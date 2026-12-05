@@ -1,0 +1,69 @@
+{
+  "app": "amaya-plugins",
+  "display_name": "amaya-plugins",
+  "generated_at": "2026-12-05T22:15:45.463Z",
+  "generator": "split-apps-to-repos.mjs --inventory",
+  "own_source": [
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": ".claude-plugin",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 1
+    },
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "docs",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 5
+    },
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "plugins",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 3
+    },
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "runtime",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 2
+    },
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "scripts",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 2
+    },
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "snap_modules",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 1
+    },
+    {
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "supabase_migrations",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 1
+    }
+  ],
+  "parts": [
+    {
+      "part_key": "snap:snap_modules",
+      "kind": "snap",
+      "status": "present",
+      "origin_repo": "ATTOH-DIGITAL/amaya-plugins",
+      "origin_path": "snap_modules",
+      "origin_sha": "d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04",
+      "files_copied": 1
+    }
+  ],
+  "consumed_by": [],
+  "standalone": {
+    "standalone": false,
+    "entry_point": null,
+    "deploy_config": null,
+    "entry_points": [],
+    "deploy_configs": []
+  }
+}
