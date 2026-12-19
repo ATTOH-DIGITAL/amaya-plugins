@@ -1,16 +1,15 @@
 # AMAYA Plugins
 
 Engine: Formations and corporate services OS (ATTOH) · Skins: Incorpwise (own Stripe)
+Station: 3 REACH & CLOSE · Platform: Formations and corporate services OS · OS: Formations and corporate services OS
+State: BUILT not deployed (no live URL for this repo; nothing probed)
+Runs on: none (no deploy target found in repo) · DB: lwdyavegznmiyxbetfkn (never ofcjggvruhwhaqthdwxa)
+Owner: ATTOH 100%
 
-<!-- STATUS-BLOCK --> **Status** (2026-12-13, reconciled to PLAN/REPO-CONSOLIDATION.tsv row 67 and live probes; live list ATTOH-DIGITAL/brg-operations#5138)
-- What it is: AMAYA Plugins: plugin marketplace (/plugin marketplace add ATTOH-DIGITAL/amaya-plugins) with UK business-formation and SME-operations skills.
-- Serves: Formations and corporate services OS (Incorpwise); plan home: Distribution channel: Claude Code plugin marketplace for formation and SME skills (lead-gen to Incorpwise). Owner: Craig (ATTOH); the code is ATTOH's.
-- Own site on this OS: none yet in PLAN/businesses/INDEX.md; this repo reaches customers through the door named in the plan row below.
-- Live host of this repo: none yet. Route (plan row): Already deployed: GitHub-hosted marketplace.
-- State: GOING LIVE. Next step: add as a channel row in partner packs; keep skills pointing to incorpwise.co.uk.
-- Agents and lanes (plan row): HANNIBAL (OS assembly) + codex lane (deploy).
-- DB: lwdyavegznmiyxbetfkn only; never the paused project ofcjggvruhwhaqthdwxa (CLAUDE.md doctrine, 13 Dec 2026).
-- Hosting: provider-neutral (Azure Container Apps, Google Cloud Run or Cloudflare, chosen per platform, client and cell); schedules on Workers cron, Supabase pg_cron/edge or JEV; GitHub Actions is off, so checks run locally; n8n is legacy; Railway and Netlify are retired.
+What it does: AMAYA Plugins: plugin marketplace (/plugin marketplace add ATTOH-DIGITAL/amaya-plugins) with UK business-formation and SME-operations skills.
+Why it exists: first commit 9e91b7e on 2026-06-07: "feat(amaya): clean AMAYA plugin marketplace + uk-company-formation skill" (WHY-EACH-SYSTEM-20261213)
+Don't rebuild: this repo's own code (top folders: `docs/`, `plugins/`, `runtime/`, `scripts/`, `snap_modules/`, `supabase_migrations/`); check builder_blocks and Related before building anything like it
+Related: none recorded in REPO-REGISTER or ONE-HOME-MAP
 
 A Claude Code plugin marketplace from **AMAYA Holdings** — practical UK business-formation and SME-operations skills for founders and builders.
 
@@ -64,3 +63,11 @@ Example call:
 ```bash
 node scripts/bot_verify.mjs
 ```
+
+
+## Status and next step
+
+- Next step: add as a channel row in partner packs; keep skills pointing to incorpwise.co.uk.
+- Agents and lanes: HANNIBAL (OS assembly) + codex lane (deploy).
+- Own site on this OS: none yet in PLAN/businesses/INDEX.md; this repo reaches customers through the door named in the plan row below.
+- Earlier plan host (probed 2026-12-13: not serving the app): none yet. Route (plan row): Already deployed: GitHub-hosted marketplace.
