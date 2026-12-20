@@ -128,6 +128,65 @@ The ATTOH estate already contains the AMAYA Founder OS and AMAYA Foundry console
 
 **This is an activation and routing exercise, not a build programme.**
 
+## Live estate activation evidence — 20 December 2026
+
+Read-only checks were run against the current estate project `lwdyavegznmiyxbetfkn` and the current `sme-growth-team/main` source. This is a point-in-time operational snapshot, not a guarantee of continued health.
+
+### AMAYA work is already present in the office registry
+
+The existing workflow registry already contains AMAYA-related work owned by current agents:
+
+| Existing workflow | Owner | Current registry state | Existing purpose |
+|---|---|---|---|
+| `office:mason:amayaholdings:content-draft` | MASON | Active | AMAYA content drafts; approval before sending |
+| `office:otto:amaya:funding-match-report` | OTTO | Active | Funding match report |
+| `office:sterling:amaya:tax-and-compliance-health-report` | STERLING | Active | Tax and compliance report |
+| `office:zara:amaya:companies-house-compliance-register` | ZARA | Active | Companies House monitoring |
+| `office:beacon:amayaholdings:traffic-and-measurement-report` | BEACON | Active | Traffic and measurement |
+| `office:maya:amayaholdings:front-door-reply-drafts` | MAYA | Active | Front-door reply drafts |
+| `office:reception:amayaholdings:front-door-triage-register` | RECEPTION | Active | Front-door triage |
+| `office:site:outreach:amayaholdings.co.uk` | MASON | One-off | Site outreach draft |
+| `office:site:page:amayaholdings.co.uk` | MASON | One-off | Site page draft |
+
+This means AMAYA already has registered work routes through the existing office. Do not create replacement jobs or a new AMAYA agent for these functions.
+
+### Existing control-plane state
+
+| Control / runtime | Read-only result | Meaning |
+|---|---|---|
+| `founder_os_config.autonomy_master_enabled` | true | Master autonomy setting is enabled |
+| `fleet_switch.enabled` | true | Fleet switch is enabled |
+| `agent_office.workers_ai_ready` | true | Workers AI readiness flag has a recorded successful probe |
+| `agent_runtime_binding` | 212 rows: 208 edge, 4 pg_cron | Existing runtime bindings are present |
+| `agent_runtime_contract` | 96 rows, 0 complete | Runtime contracts are not fully evidenced |
+| `agent_heartbeat` | 76 rows: 63 healthy, 13 degraded | Fleet is active but not entirely healthy |
+
+### Current blockers are runtime/permission state, not missing product architecture
+
+At the time of the check, the core office agents reported:
+
+- HANNIBAL — degraded: portal-bridge seat expired.
+- MAYA — degraded: office intake hit its budget ceiling.
+- MASON — degraded: gateway timeout/network on a content-draft route.
+- PERCY — degraded: gateway timeout/network on procurement review.
+
+The runtime contracts for HANNIBAL, MAYA, MASON, OTTO and PERCY have tool registrations, but still record gaps such as unverified OS assembly links, missing tool-execution proof, and missing data/memory scopes. Tool registration alone does not grant permission.
+
+**Therefore:** the fleet and autonomy controls are enabled and AMAYA's work routes exist, but full unattended AMAYA operation is not yet proven. The immediate work is to restore the existing HANNIBAL/MAYA/MASON routes and complete the existing agents' runtime contracts using verified permissions and evidence. This is configuration, credentials/seat health and operational acceptance — not a new software build.
+
+### No-build acceptance for AMAYA
+
+1. Use the existing AMAYA Founder OS and Foundry pages.
+2. Keep the existing AMAYA workflow registrations and owners.
+3. Restore the existing HANNIBAL, MAYA and MASON routes.
+4. Verify each required agent's toolbelt, data scope, memory scope, runbook and live execution proof.
+5. Route AMAYA plugin/marketplace work through existing plugin-authoring and builder capabilities.
+6. Verify the security gate through SENTRY's existing interfaces.
+7. Verify deployment and distribution through existing approved services.
+8. Close only when the Foundry shows a real run, returned result, approval where required and deployment evidence.
+
+No new agent, database, gateway, marketplace framework or Dark Factory orchestrator is authorised or required for this activation pass.
+
 ## Target commercial product — remaining product work
 
 These are product requirements, not claims of existing implementation.
