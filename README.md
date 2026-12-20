@@ -65,6 +65,35 @@ The status below is deliberately conservative. A repository or component existin
 - External publication, payment/refund actions, permission escalation and destructive operations require explicit policy and approval gates.
 - Pin integration versions and provide compatibility checks, rollback and deprecation handling.
 
+## Existing estate assets — verified source locations
+
+The following capabilities already exist in the estate. AMAYA's first step is to use these existing surfaces and configurations, not to commission replacements.
+
+| Existing capability | Verified source | What AMAYA should use | Evidence / boundary |
+|---|---|---|---|
+| Central agent/plugin marketplace | `ATTOH-DIGITAL/sme-growth-team/_core/agents-v2/.claude-plugin/marketplace.json` | Existing Claude/Cowork marketplace and its agent/vertical plugin catalogue | The marketplace is named `brg-agents`; AMAYA's own marketplace remains separately installable. AMAYA is not currently listed in that central manifest. |
+| Plugin creation and skill authoring | `_core/agents-v2/plugins/vertical-plugins/_meta/commands/new-plugin.md`, `new-skill.md`, and `_meta/skills/create-brg-plugin/SKILL.md` | Existing plugin/skill authoring workflow and validation | This already scaffolds agent-plugin and vertical-plugin structures and registers them in the central marketplace. Use it to manage existing AMAYA assets; do not create a duplicate authoring framework. |
+| Agent definitions and specialist roles | `_core/agents-v2/plugins/agent-plugins/` | Existing named agents and their canonical prompts | Current main-branch tree scan: 26 agent plugin manifests and 27 agent prompt files. This is source inventory, not proof every agent is switched on. |
+| Vertical skills and MCP declarations | `_core/agents-v2/plugins/vertical-plugins/` | Existing reusable skill families and declared MCP connectors | Current main-branch tree scan: 12 vertical `.mcp.json` files, 12 vertical plugin manifests and 377 `SKILL.md` files within agents-v2 (including vendored copies). |
+| Managed-agent packaging | `_core/agents-v2/managed-agent-cookbooks/` | Existing agent deployment recipes where the corresponding runtime is approved | Current main-branch tree scan: 22 `agent.yaml` cookbooks. A cookbook file is not proof of a deployed managed agent. |
+| Agent model routing | `_core/agents-v2/scripts/run-agent.py` and each agent's `*.runtime.json` | Existing LiteLLM task/model routing | The script describes a single draft-only LLM task dispatch. It is not, by itself, the full tool-using autonomous runtime. |
+| Model gateway | `_ops/litellm-gateway/` including `config.yaml`, `README.md`, `PRODUCT-ROUTING-MAP.md` | Existing model aliases, provider routing and cost controls | Live health, credentials and active route configuration must be checked before AMAYA relies on a particular model. |
+| Governed MCP execution | `_ops/mcp-tool-runner/` including `app.py`, `runner.py`, `policy.py`, `config/tool-runner.registry.json` | Existing authenticated, policy-enforced MCP execution for its approved read-only tools | The checked registry exposes only `fetch` and `accounting`; it is read-only. Do not treat it as a general plugin code-execution or publishing runtime. |
+| Agent gateway and interface routing | `_core/agent-gateway/brg-agent-gateway.mjs` and its `agent-mesh.mjs` dependency | Existing gateway entry point for supported surfaces and agent/door routing | Code declares dot, onepane, voice, Telegram, phone, API and CLI surfaces. Runtime health and correct AMAYA tenant/caller binding still need a live check. |
+| Existing Dark Factory orchestration | `_core/ops-control/ops/dark_factory_orchestrator.py` and `dark_factory_scoreboard.py` | Reuse only the capabilities that have passed live proof | The checked orchestrator explicitly labels its pipeline simulation-only and refuses live certification. Do not use its simulation receipt as proof of a real build, deployment or payment. |
+| Product/parts catalogue | Live `builder_blocks`, `product_parts`, `partner_component_binding`, and `mv_block_substrate` in the canonical estate register | Resolve and reuse existing parts by capability description and source path | Follow `_core/system/REGISTER-HOW-TO-READ-IT.md`: `verified_by_probe is not true` means unjoined/unchecked, not unbuilt. Use `register_coverage(ARRAY[...])` and substrate evidence before declaring a gap. |
+| App assembly | Existing App Builder repository and its assembler/materialiser/deployment interfaces | Use existing assembly and deployment surfaces for AMAYA packaging where the actual callable contract is verified | Do not assume a source file means a deployed endpoint; identify and call the existing interface. |
+| Security assurance | Pharoah SENTRY (as supplied in the current project handoff) | Submit AMAYA packages through SENTRY's existing posture, gate and audit interfaces | SENTRY's database persistence and Cloudflare gateway deployment were identified as outstanding in its handoff. Do not mark those paths connected until live proof. |
+| Creative and release distribution | Existing MASON, Packaging OS and Distribution OS | Prepare product listings, release notes, screenshots and channel-specific campaign assets | MASON prepares; publication remains behind the existing approval and publisher gates. |
+
+### What this means for AMAYA
+
+- The estate already has a plugin/skill marketplace pattern, plugin-authoring commands, agent definitions, vertical skill libraries, MCP declarations, a model gateway, an MCP execution gateway, an agent gateway, a parts register and a Dark Factory codebase.
+- AMAYA should use those existing assets as its operating machinery. Do not create another agent fleet, model gateway, MCP runner, plugin scaffold, parts catalogue or generic orchestrator.
+- The standalone AMAYA Claude marketplace package remains its own customer-facing product entry point. Its relationship to the central `brg-agents` marketplace is a registration/distribution decision, not a reason to duplicate the package.
+- The existing MCP Tool Runner is read-only; the existing Dark Factory orchestrator is simulation-only. Those limitations must be respected rather than papered over with optimistic status labels.
+- Any integration status must be based on a real invocation and returned evidence. If a capability is already available through an existing approved interface, configure and invoke it; do not create a replacement.
+
 ## Target commercial product — remaining product work
 
 These are product requirements, not claims of existing implementation.
