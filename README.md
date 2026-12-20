@@ -187,9 +187,9 @@ The runtime contracts for HANNIBAL, MAYA, MASON, OTTO and PERCY have tool regist
 
 No new agent, database, gateway, marketplace framework or Dark Factory orchestrator is authorised or required for this activation pass.
 
-## Target commercial product — remaining product work
+## AMAYA product acceptance — reuse existing implementations first
 
-These are product requirements, not claims of existing implementation.
+The following describes what the finished commercial product must do. It is **not** a new build list. For every item, first locate the existing working implementation anywhere in the ATTOH estate, record its canonical source and connect AMAYA to it. Mark a genuine gap only after checking the relevant repositories, live services and registered parts. Do not recreate an existing capability.
 
 ### Customer marketplace
 - Public catalogue, search, categories, plugin detail pages and verified listings.
@@ -236,22 +236,20 @@ For every job it must record:
 
 The agent may autonomously research, draft, build, test, scan and prepare releases within its permissions. Publishing, charging/refunding, granting elevated permissions and destructive actions remain approval-gated unless an explicitly authorised policy says otherwise.
 
-## Recommended delivery sequence
+## No-build activation sequence
 
-| Priority | Deliverable | Acceptance evidence |
+| Order | Action | Acceptance evidence |
 |---|---|---|
-| P0 | Repository and estate dependency audit | Verified source map, contracts, versions and no invented endpoints |
-| P0 | Canonical plugin manifest and SDK | Schema validation, example plugin and compatibility tests |
-| P0 | Marketplace MVP and customer journey | Customer can register, discover and manage a test plugin |
-| P0 | Secure plugin packaging and isolated execution model | Malicious/invalid package tests fail safely; no execution in web process |
-| P1 | Developer studio and publishing workflow | Developer can create, validate, submit and version a plugin |
-| P1 | MCP, CLI and REST adapters | Same authorised plugin operations work through each supported interface |
-| P1 | Persistence, identity and billing | Multi-instance persistence, tenant isolation and payment/entitlement tests |
-| P1 | SENTRY integration | Real scan result, fail-closed release gate and evidence record |
-| P2 | App Builder and parts-catalogue integration | AMAYA invokes a pinned builder capability and receives a verified receipt |
-| P2 | Factory Director agent | End-to-end request-to-tested-package workflow with audit and approvals |
-| P2 | Distribution, MASON and monitoring | Approved release produces version-bound assets and monitored distribution |
-| P3 | Production launch | Deployed customer journey, support, recovery, security and commercial acceptance |
+| 1 | Find and reuse the existing implementation for each AMAYA product capability | Canonical source repository, files, service and owner recorded |
+| 2 | Keep the current AMAYA marketplace package and formation skill intact | Existing Claude marketplace install and skill validation pass |
+| 3 | Route AMAYA work through the existing Founder OS, Foundry and office queue | Existing MAYA/HANNIBAL instruction and returned-result path works |
+| 4 | Use the existing plugin/skill authoring, App Builder and parts catalogue | An existing approved capability is discovered and invoked; no duplicate is created |
+| 5 | Use SENTRY, existing authentication, data, billing and deployment services | Each existing service passes its live health and permission checks |
+| 6 | Use MASON, Packaging OS and Distribution OS for approved launch assets | Version-bound campaign pack and distribution draft are returned for approval |
+| 7 | Restore current degraded agent routes and complete runtime evidence | HANNIBAL, MAYA and MASON healthy; relevant runtime contracts complete and execution receipts recorded |
+| 8 | Accept AMAYA as operational | Real end-to-end job, saved result, approval where required and deployment evidence |
+
+Do not create a new agent, service, database, gateway, SDK, runtime or orchestrator during this activation pass. If a capability cannot be reached, identify the existing route, permission, credential, budget or health fault and restore it.
 
 ## Development and verification
 
