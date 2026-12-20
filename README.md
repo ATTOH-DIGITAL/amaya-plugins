@@ -94,6 +94,40 @@ The following capabilities already exist in the estate. AMAYA's first step is to
 - The existing MCP Tool Runner is read-only; the existing Dark Factory orchestrator is simulation-only. Those limitations must be respected rather than papered over with optimistic status labels.
 - Any integration status must be based on a real invocation and returned evidence. If a capability is already available through an existing approved interface, configure and invoke it; do not create a replacement.
 
+## AMAYA's existing operating control plane — use this, do not build another
+
+The ATTOH estate already contains the AMAYA Founder OS and AMAYA Foundry consoles. These are the operating surfaces for the product and its agent-run production line.
+
+| Existing surface | Canonical source in ATTOH-DIGITAL/sme-growth-team | Existing purpose | How AMAYA Plugins uses it |
+|---|---|---|---|
+| AMAYA Founder OS / command centre | _web/portal-netlify/amaya-os.html | Founder instruction form, office board, decisions/exceptions, estate view and console navigation | Use as the founder control surface for AMAYA product instructions and returned results |
+| AMAYA Foundry / factory floor | _web/portal-netlify/amaya-factory.html and js/csp-inline/amaya-factory-inline.js | Eight stations: Origination, Formation, Build, Funding, Operation, Quality, Rollout and Delivery; floor telemetry and business/department work tracking | Treat the eight existing stations as AMAYA's production workflow; do not create another factory |
+| AMAYA Agents console | _web/portal-netlify/amaya-agents.html and js/csp-inline/amaya-agents-inline.js | Agent roster, queue work, management team, production house, sales floor and run status | Use existing agent and queue records; do not create a new AMAYA agent fleet |
+| Shared AMAYA Founder OS data loader | _web/portal-netlify/js/amaya-os-live.js | Authenticated reads through /api/founder-os-rpc, with strict response validation and explicit unavailable states | Use the existing founder session and live data contracts; never invent local status or stale fallback counts |
+| Office instruction / evidence flow | _web/portal-netlify/agent-office.js, portal-brain.js and the existing office register | Founder-authenticated office reads and instruction/return evidence | Route AMAYA product work through the existing MAYA/HANNIBAL office path |
+| Existing production owners | _core/agents-v2/plugins/agent-plugins/hannibal/agents/hannibal.md, mason/agents/mason.md, plus the registered specialist agents | HANNIBAL coordinates and checks delivery; MAYA returns instructions/results; MASON owns creative production and routes approved work | Reuse the current owners and their permissions. Do not invent an AMAYA Factory Director agent. |
+
+### Operating rule
+
+- HANNIBAL coordinates delivery; MAYA returns the result with evidence. The AMAYA Foundry page states this directly.
+- Use the existing eight production stations and current office queue. Treat each station as a route through existing tools and agents, not a request to create eight services.
+- Use the existing founder_os_overview / founder OS RPC and office-register data contracts. The Foundry UI already distinguishes fixed station descriptions from live telemetry.
+- The agents console explicitly reports unavailable sources rather than fabricating zeros. Preserve that behaviour.
+- MASON uses the existing creative applications, Packaging OS and Distribution OS. Publication remains behind the existing approval gate.
+- The separate Python dark_factory_orchestrator.py found under _core/ops-control/ops/ is explicitly simulation-only and cannot certify live work. Do not confuse that simulation with the existing AMAYA Foundry console or treat its simulation receipts as production evidence.
+- The existing _ops/mcp-tool-runner is a bounded read-only gateway for its approved tools; it is not the general write/publish runtime. Use the existing authorised office/agent gateway and each owning system's approved interface for actions.
+
+### Tonight's no-build operating sequence
+
+1. Open AMAYA Founder OS and use its existing founder-authenticated office instruction route.
+2. Route the AMAYA Plugins task through the existing MAYA/HANNIBAL path and assign only already-enabled specialist capabilities.
+3. Use the existing plugin authoring/marketplace assets under _core/agents-v2; keep the current AMAYA Claude marketplace package intact.
+4. Use the existing App Builder/parts catalogue, SENTRY, model gateway, deployment, Packaging OS and Distribution OS only through their already-approved interfaces.
+5. Check each result in the existing Foundry/Agents consoles and retain the actual source revision, run result, approval and deployment evidence.
+6. If an existing connection is switched off or lacks permission, report the exact existing control/permission that needs enabling. Do not replace it with new code or another service.
+
+**This is an activation and routing exercise, not a build programme.**
+
 ## Target commercial product — remaining product work
 
 These are product requirements, not claims of existing implementation.
