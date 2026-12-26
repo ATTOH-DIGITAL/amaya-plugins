@@ -1,5 +1,27 @@
 # PILLARS: amaya-plugins
 
+<!-- GOLD-REPO-STATUS-20261226 START -->
+## Current source and activation status — 26 December 2026
+
+**Source inspected:** `main` at [`dd2d09d6729c`](https://github.com/ATTOH-DIGITAL/amaya-plugins/tree/dd2d09d6729cc1c522bc365e12ba8dc670da1d5b); complete tracked tree: 19 paths, 3 non-vendored source files, 0 test file paths (not test execution), 10 Markdown paths. Existing historical content is retained.
+
+**Current activation:** This is a source inventory only. Hosting and runtime execution have not been independently checked in this pass.
+
+**Runtime/source manifests:** `package.json`  
+**Deployment definitions:** No standard manifest found in the complete source tree.
+
+| Canonical pillar path | Source evidence |
+|---|---|
+| P1 docs/ | present |
+| P2 runtime/ | present |
+| P3 snap_modules/manifest.json | present |
+| P4 supabase_migrations/ | present |
+| P5 scripts/bot_verify.mjs | present |
+
+**Remaining acceptance:** Check the existing run and deployment instructions against actual tests; distinguish layout presence from runtime acceptance. This source pass does not certify every Markdown claim, deployed runtime or customer outcome.
+<!-- GOLD-REPO-STATUS-20261226 END -->
+
+
 Canonical; white-label copy at Supremebusinessadvisory/amaya-plugins
 
 Repo: ATTOH-DIGITAL/amaya-plugins | Written 2026-12-05 | Base: `main` head `d1c658ad9ad4f5fd47677beeedbd72b5cb4e2f04`
